@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE €1 PROJECT — One euro. One big experiment.</title>
+<meta name="description" content="A transparent personal fundraising experiment built around voluntary one-euro contributions.">
+<style>
+:root{color-scheme:dark;--bg:#080d19;--panel:#111a2c;--line:#263550;--muted:#aab6cb;--lime:#c8f477;--white:#f7f9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263d5e 0%,var(--bg) 58%);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(980px,92%);margin:auto;padding:34px 0 56px}
+nav{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.86rem}
+.brand{font-weight:850;letter-spacing:.08em;color:var(--white)}
+.pill{border:1px solid #53627a;border-radius:99px;padding:7px 11px;font-size:.72rem;letter-spacing:.12em;color:var(--lime)}
+.hero{text-align:center;padding:76px 0 44px}
+.kicker{color:var(--lime);font-size:.76rem;letter-spacing:.22em;font-weight:750}
+h1{font-size:clamp(3.2rem,11vw,7.3rem);letter-spacing:-.085em;line-height:.86;margin:23px 0}
+h1 span{color:var(--lime)}
+.sub{max-width:660px;margin:0 auto;color:var(--muted);font-size:clamp(1rem,2.4vw,1.22rem);line-height:1.65}
+.panel{background:linear-gradient(145deg,rgba(20,31,51,.97),rgba(14,22,38,.97));border:1px solid var(--line);border-radius:25px;padding:clamp(22px,4vw,36px);box-shadow:0 20px 70px #0003}
+.goalhead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.target{font-size:clamp(2.8rem,8vw,5.3rem);font-weight:850;letter-spacing:-.07em;margin:12px 0 4px}
+.target small{font-size:.35em;color:var(--muted);letter-spacing:0}
+.progress{height:13px;border-radius:99px;background:#293650;overflow:hidden;margin:22px 0 12px}
+.progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#a4df53,var(--lime));border-radius:99px}
+.metrics{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.86rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 0}
+.tile{padding:20px;border:1px solid var(--line);border-radius:18px;background:#0d1627}
+.tile b{display:block;color:var(--lime);font-size:1.05rem;margin-bottom:8px}.tile p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55}
+section{margin-top:22px}.section-title{font-size:1.35rem;margin:0 0 12px;letter-spacing:-.03em}
+.bodycopy{color:var(--muted);line-height:1.7;margin:0}
+.notice{margin-top:20px;padding:17px 19px;border:1px solid #657345;background:#182317;border-radius:15px;color:#d9e8c1;line-height:1.6;font-size:.9rem}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq article{padding:18px;border:1px solid var(--line);border-radius:16px;background:#0d1627}.faq h3{margin:0 0 8px;font-size:1rem}.faq p{margin:0;color:var(--muted);line-height:1.55;font-size:.9rem}
+footer{padding:30px 0 0;color:#77849c;font-size:.8rem;line-height:1.6;text-align:center}
+@media(max-width:650px){.hero{padding:60px 0 34px}.grid{grid-template-columns:1fr}.faq{grid-template-columns:1fr}.metrics{font-size:.76rem}}
+</style></head>
+<body><main>
+<nav><div class="brand">THE €1 PROJECT</div><div class="pill">PRE-LAUNCH PREVIEW</div></nav>
+<header class="hero"><div class="kicker">ONE EURO. ONE BIG EXPERIMENT.</div><h1>SMALL GIVING.<br><span>BIG GOAL.</span></h1>
+<p class="sub">What could happen if a lot of people each chose to contribute just €1? This project explores that idea openly, one voluntary contribution at a time.</p></header>
+<div class="panel">
+ <div class="goalhead"><div class="label">Fundraising target</div><div class="pill">NOT YET ACCEPTING CONTRIBUTIONS</div></div>
+ <div class="target">€1,000,000 <small>goal</small></div>
+ <div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+ <div class="metrics"><span>Raised: €0 · launch pending</span><span>0% of target</span></div>
+</div>
+<section class="grid">
+ <div class="tile"><b>01 / The idea</b><p>Invite people to voluntarily contribute a small amount and see what collective participation can achieve.</p></div>
+ <div class="tile"><b>02 / The purpose</b><p>Funds, if the campaign launches, are intended for personal financial security and a future car purchase.</p></div>
+ <div class="tile"><b>03 / The promise</b><p>Clear information about the organizer, fees, amount received and how the funds are used.</p></div>
+</section>
+<section class="panel">
+ <h2 class="section-title">A transparent experiment</h2>
+ <p class="bodycopy">The suggested contribution is €1, but participation is completely optional. This is a personal fundraising idea, not a charity and not an investment. Contributors should not expect repayment, rewards or financial returns. The final campaign page will identify the organizer and explain the destination of funds before any payment is accepted.</p>
+ <div class="notice"><strong>Preview only:</strong> This page is not live fundraising. No payments can be made and the €0 total is a placeholder, not a live account balance. A real-time total requires a secure payment provider and a connected backend. As the organizer is under 18, a parent or legal guardian will need to help check the legal and payment-provider requirements before launch.</div>
+</section>
+<section class="panel">
+ <h2 class="section-title">Questions people should be able to answer</h2>
+ <div class="faq">
+  <article><h3>Where does the money go?</h3><p>To the personal goals stated above: financial security and a future car purchase.</p></article>
+  <article><h3>Is it a donation to charity?</h3><p>No. It is intended as a personal fundraiser. It should never be presented as a charitable donation.</p></article>
+  <article><h3>Do I have to give €1?</h3><p>No. Any contribution would be voluntary, and nobody should give money they cannot afford.</p></article>
+  <article><h3>Can I pay now?</h3><p>No. Payments are disabled until the organizer, terms and secure payment setup have been checked.</p></article>
+ </div>
+</section>
+<footer>THE €1 PROJECT · Website concept preview · No payments accepted<br>Campaign details and live progress will be added only after the project is ready to launch.</footer>
+</main></body></html>
